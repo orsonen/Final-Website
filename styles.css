@@ -1,0 +1,36 @@
+body{
+    margin: 0;
+    font-family: "Dongle", sans-serif;
+}
+.hero-section{
+    background-image: url(Images/title_page.jpg);
+    background-size: 80rem;
+    background-position: 25% 75%;
+    background-repeat: no-repeat;
+}
+img{
+    max-width: 15%;
+    display: block;
+    margin-inline: auto;
+    padding-top: 1rem;
+}
+header nav{
+    padding: 1rem;
+    text-align: center;
+}
+nav a{
+    color: #fffbc9;
+    text-decoration: none;
+}
+h1{
+    color: #fffbc9;
+    font-family: "Erica One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 70px;
+    padding-top: 10rem;
+    padding-left: 1rem;
+}
+.footer img{
+    max-width: 8%;
+}
