@@ -29,14 +29,11 @@ nav a{
     font-size: 32px;
     margin: .5rem;
 }
-.hcontact{
-    margin: 1.75rem;
-}
 nav img{
     width: 3.5rem;
     position: absolute;
     top: 5.25rem;
-    right: 10.25rem;
+    right: 9rem;
 }
 h1{
     display: flex;
@@ -135,4 +132,194 @@ footer h4{
 }
 .about footer{
     padding-top: 1rem;
+}
+.rootspage{
+    background-color: #fffbc9;
+}
+.rootspage nav a{
+    color: #2d482d;
+}
+.rootspage h1{
+    color: #2d482d;
+    padding-top: 0;
+    padding-left: 2rem;
+    margin-top: 0;
+}
+.rootspage p{
+    font-family: "Dongle", sans-serif;
+    font-weight: 400;
+    font-style:normal;
+    font-size: 38px;
+    line-height: 3rem;
+    margin: 3rem;
+    margin-top: 2rem;
+    color: #2d482d;
+    margin-bottom: 2rem;
+}
+.roots-link img{
+    width: 13rem;
+    position: absolute;
+    top: 93.75rem;
+    right: 5rem;
+}
+.rootspage footer{
+    padding-top: 1rem;
+}
+.link2{
+    padding-bottom: 5rem;
+}
+.arrow img{
+    width: 5rem;
+    position: absolute;
+    top: 93.5rem;
+    right: 14rem;
+}
+.menu{
+    background-color:#fffbc9;
+}
+.menu p{
+    font-family: "Dongle", sans-serif;
+    font-weight: 400;
+    font-style:normal;
+    font-size: 38px;
+    line-height: 3rem;
+    margin: 3rem;
+    margin-top: 2rem;
+    color: #2d482d;
+    margin-bottom: 2rem;
+}
+.menu nav a{
+    color:#2d482d;
+}
+.menu h1{
+    color: #2d482d;
+    padding-top: 0;
+    padding-left: 2rem;
+    margin-top: 0;
+}
+.originals img{
+    max-width: 100%;
+}
+.specials{
+    background-color: #2d482d;
+}
+.specials h1{
+    color: #fffbc9;
+}
+.specials p{
+    color: #fffbc9;
+    font-family: "Dongle", sans-serif;
+    font-weight: 400;
+    font-style:normal;
+    font-size: 38px;
+    line-height: 3rem;
+    margin: 3rem;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+.specials img{
+    width: 20rem;
+    display: block;
+    margin-inline: auto;
+    padding: 1rem;
+}
+.cropped-image{
+    width: 300px;
+    height: 600px;
+    object-fit: cover;
+    object-position: center;
+}
+.cropped{
+    width: 600px;
+    height: 400px;
+    object-fit: cover;
+    object-position: 20% 80%;
+}
+.contact{
+    background-image: url(Images/about.jpg);
+    background-size: 65rem;
+    background-position: -70px -40px;
+    background-repeat: no-repeat;
+    min-height: 80vh;
+    padding-bottom: 2rem;
+}
+.contact h1{
+    padding-top: 0;
+    margin-top: 0;
+}
+.owners{
+    color: #2d482d;
+    font-size: 30px;
+    background-color: #fffbc9;
+    text-align: center;
+    box-sizing: border-box;
+    width: 80%;                            
+    margin: 10px auto;            
+    padding: 25px;                
+    border: 10px solid #d56240;
+    border-radius: 100px;
+}
+.owners h2{
+    font-family: "Erica One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 40px;
+    margin: 0;
+    line-height: 3rem;
+}
+.owners h3{
+    font-family: "Dongle", sans-serif;
+    font-weight: 400;
+    font-style:normal;
+    font-size: 45px;
+    line-height: 2rem;
+    margin: 1rem;
+}
+.owners h4{
+    font-family: "Dongle", sans-serif;
+    font-weight: 400;
+    font-style:normal;
+    font-size: 30px;
+    line-height: 2rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    text-align: left;
+}
+.director{
+    color: #2d482d;
+    font-size: 30px;
+    background-color: #fffbc9;
+    text-align: center;
+    box-sizing: border-box;
+    width: 80%;                            
+    margin: 10px auto;            
+    padding: 25px;                
+    border: 10px solid #d56240;
+    border-radius: 100px;
+}
+.director h2{
+    font-family: "Erica One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 40px;
+    margin: 2rem;
+    line-height: 3rem;
+}
+.director h3{
+    font-family: "Dongle", sans-serif;
+    font-weight: 400;
+    font-style:normal;
+    font-size: 45px;
+    line-height: 2rem;
+    margin: 2rem;
+}
+.director h4{
+    font-family: "Dongle", sans-serif;
+    font-weight: 400;
+    font-style:normal;
+    font-size: 30px;
+    line-height: 2rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    text-align: left;
 }
