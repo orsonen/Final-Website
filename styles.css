@@ -9,7 +9,7 @@ body{
     background-repeat: no-repeat;
     min-height: 80vh;
 }
-img{
+header img{
     max-width: 15%;
     display: block;
     margin-inline: auto;
@@ -57,16 +57,82 @@ footer{
     background-color: #2d482d;
     font-size: 30px;
 }
-.image-row{
-    display: flex;
-    justify-content:center ;
-    align-items: center;
-}
 footer img{
     max-width: 8%;
+}
+.img-footer{
+    display: flex;
+    gap: 1rem;
+    padding-left: 3rem;
+    padding-bottom: 2rem;
+}
+.image-size{
+    max-width: 7rem;
+    position: absolute;
+    top: 48rem;
+    right: 16rem;
 }
 footer h4{
     margin: 1rem;
     padding-left: 2rem;
     line-height: 1;
+}
+.about{
+    background-color: #fffbc9;
+}
+.about nav a{
+    color: #2d482d;
+}
+.about h1{
+    color: #2d482d;
+    padding-top: 0;
+    padding-left: 2rem;
+    margin-top: 0;
+}
+.about main img{
+    max-width: 100%;
+}
+.image-wrapper{
+    position: relative;
+    display: inline-block;
+}
+.base-image{
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+.overlay-image{
+    position: absolute;
+    bottom: 77px;
+    right: 77px;
+    width: 20rem;
+    z-index: 2;
+    border: 8px solid #d56240;
+}
+.about p{
+    font-family: "Dongle", sans-serif;
+    font-weight: 400;
+    font-style:normal;
+    font-size: 38px;
+    line-height: 3rem;
+    margin: 3rem;
+    margin-top: 2rem;
+    color: #2d482d;
+    margin-bottom: 2rem;
+}
+.bold{
+    font-family: "Erica One", sans-serif;
+    font-weight: bold;
+    font-style: normal;
+    font-size: 40px;
+}
+.bold a{
+    color: #2d482d;
+    text-decoration: none;
+}
+.link p{
+    padding-left: 2rem;
+}
+.about footer{
+    padding-top: 1rem;
 }
