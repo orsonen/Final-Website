@@ -82,6 +82,10 @@ footer h4{
 .about nav a{
     color: #2d482d;
 }
+.about nav img{
+    top: 5.4rem;
+    right: 10.25rem;
+}
 .about h1{
     color: #2d482d;
     padding-top: 0;
@@ -147,6 +151,10 @@ footer h4{
 .rootspage nav a{
     color: #2d482d;
 }
+.rootspage nav img{
+    top: 5.4rem;
+    right: 10.25rem;
+}
 .rootspage h1{
     color: #2d482d;
     padding-top: 0;
@@ -200,13 +208,15 @@ footer h4{
     font-style:normal;
     font-size: 38px;
     line-height: 3rem;
-    margin: 3rem;
-    margin-top: 2rem;
+    padding-left: 3rem;
     color: #2d482d;
-    margin-bottom: 2rem;
 }
 .menu nav a{
     color:#2d482d;
+}
+.menu nav img{
+    top: 5.4rem;
+    right: 10.25rem;
 }
 .menu h1{
     color: #2d482d;
@@ -214,11 +224,55 @@ footer h4{
     padding-left: 2rem;
     margin-top: 0;
 }
-.originals img{
-    max-width: 100%;
+.img-originals{
+    position: relative;
+   
+}
+.overly-green{
+    position: absolute;
+    font-family: "Dongle", sans-serif;
+    font-weight: 400;
+    font-style:normal;
+    font-size: 20px;
+    line-height: 1rem;
+    top: 50%;
+    left: 19%;
+    text-align: center;
+    color: #2d482d;
+}
+.overly-peach{
+    position: absolute;
+    font-family: "Dongle", sans-serif;
+    font-weight: 400;
+    font-style:normal;
+    font-size: 20px;
+    line-height: 1rem;
+    top: 50%;
+    left: 41.5%;
+    text-align: center;
+    color: #2d482d;
+    
+}
+.overly-blue{
+    position: absolute;
+    font-family: "Dongle", sans-serif;
+    font-weight: 400;
+    font-style:normal;
+    font-size: 20px;
+    line-height: 1rem;
+    top: 50%;
+    left: 65%;
+    text-align: center;
+    color: #2d482d;
+}
+.highlight{
+    font-size: 25px;
+    line-height: 1rem;
 }
 .specials{
     background-color: #2d482d;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
 }
 .specials h1{
     color: #fffbc9;
@@ -230,9 +284,8 @@ footer h4{
     font-style:normal;
     font-size: 38px;
     line-height: 3rem;
-    margin: 3rem;
-    margin-top: 2rem;
-    margin-bottom: 2rem;
+    padding-left: 3rem;
+    padding-right: 4rem;
 }
 .specials img{
     width: 20rem;
@@ -247,28 +300,38 @@ footer h4{
     object-position: center;
 }
 .cropped{
-    width: 600px;
-    height: 400px;
+    display: block;
+    max-width: 100%;
+    width: 800px;
+    height: 350px;
     object-fit: cover;
     object-position: 20% 80%;
 }
 .image-menu{
     max-width: 7rem;
     position: absolute;
-    top: 209.15rem;
+    top: 210.1rem;
     right: 16.5rem;
+}
+.menu footer{
+    padding-top: 1rem;
+    border-top: 10px solid #fffbc9;
 }
 .contact{
     background-image: url(Images/about.jpg);
-    background-size: 65rem;
-    background-position: -70px -40px;
+    background-size: 55rem;
+    background-position: -50px -20px;
     background-repeat: no-repeat;
-    min-height: 80vh;
-    padding-bottom: 2rem;
 }
 .contact h1{
     padding-top: 0;
-    margin-top: 0;
+    padding-right: 1rem;
+    padding-bottom: 1rem;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
 }
 .owners{
     color: #2d482d;
@@ -281,6 +344,7 @@ footer h4{
     padding: 25px;                
     border: 10px solid #d56240;
     border-radius: 100px;
+    margin-bottom: 2rem;
 }
 .owners h2{
     font-family: "Erica One", sans-serif;
@@ -319,6 +383,7 @@ footer h4{
     padding: 25px;                
     border: 10px solid #d56240;
     border-radius: 100px;
+    margin-bottom: 2rem;
 }
 .director h2{
     font-family: "Erica One", sans-serif;
@@ -349,6 +414,11 @@ footer h4{
 .image-contact{
     max-width: 7rem;
     position: absolute;
-    top: 76.25rem;
+    top: 77.25rem;
     right: 16.5rem;
 }
+.contact footer{
+    border-top: 10px solid #fffbc9;
+    padding-top: 1rem;
+}
+
