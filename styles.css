@@ -226,9 +226,8 @@ footer h4{
 }
 .img-originals{
     position: relative;
-   
 }
-.overly-green{
+.overlay-green{
     position: absolute;
     font-family: "Dongle", sans-serif;
     font-weight: 400;
@@ -240,7 +239,7 @@ footer h4{
     text-align: center;
     color: #2d482d;
 }
-.overly-peach{
+.overlay-peach{
     position: absolute;
     font-family: "Dongle", sans-serif;
     font-weight: 400;
@@ -251,9 +250,8 @@ footer h4{
     left: 41.5%;
     text-align: center;
     color: #2d482d;
-    
 }
-.overly-blue{
+.overlay-blue{
     position: absolute;
     font-family: "Dongle", sans-serif;
     font-weight: 400;
@@ -292,6 +290,46 @@ footer h4{
     display: block;
     margin-inline: auto;
     padding: 1rem;
+}
+.overlay-hootie{
+    position: absolute;
+    font-family: "Dongle", sans-serif;
+    font-weight: 400;
+    font-style:normal;
+    font-size: 25px;
+    line-height: 1.5rem;
+    top: 15%;
+    left: 35%;
+    text-align: center;
+    color: #2d482d;
+}
+.overlay-coco{
+    position: absolute;
+    font-family: "Dongle", sans-serif;
+    font-weight: 400;
+    font-style:normal;
+    font-size: 25px;
+    line-height: 1.5rem;
+    top: 52%;
+    left: 35%;
+    text-align: center;
+    color: #2d482d;
+}
+.overlay-keke{
+    position: absolute;
+    font-family: "Dongle", sans-serif;
+    font-weight: 400;
+    font-style:normal;
+    font-size: 25px;
+    line-height: 1.5rem;
+    top: 81%;
+    left: 37%;
+    text-align: center;
+    color: #fffbc9;
+}
+.highlight-s{
+    font-size: 32px;
+    line-height: 2rem;
 }
 .cropped-image{
     width: 300px;
