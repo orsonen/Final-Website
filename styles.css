@@ -28,6 +28,9 @@ nav a{
     font-size: 32px;
     margin: .5rem;
 }
+nav a:hover{
+    color:#d56240 ;
+}
 nav img{
     width: 3.5rem;
     position: absolute;
@@ -81,6 +84,9 @@ footer h4{
 }
 .about nav a{
     color: #2d482d;
+}
+.about nav a:hover{
+    color: #d56240;
 }
 .about nav img{
     top: 5.4rem;
@@ -142,6 +148,9 @@ footer h4{
 .link p{
     padding-left: 2rem;
 }
+.link a:hover{
+    color: #d56240;
+}
 .about footer{
     padding-top: 1rem;
 }
@@ -154,6 +163,9 @@ footer h4{
 .rootspage nav img{
     top: 5.4rem;
     right: 10.25rem;
+}
+.rootspage nav a:hover{
+    color: #d56240;
 }
 .rootspage h1{
     color: #2d482d;
@@ -213,6 +225,9 @@ footer h4{
 }
 .menu nav a{
     color:#2d482d;
+}
+.menu nav a:hover{
+    color: #d56240;
 }
 .menu nav img{
     top: 5.4rem;
