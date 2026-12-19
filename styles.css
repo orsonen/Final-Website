@@ -71,7 +71,7 @@ footer img{
 .image-size{
     max-width: 7rem;
     position: absolute;
-    top: 48rem;
+    top: 49.5rem;
     right: 16.5rem;
 }
 footer h4{
@@ -474,4 +474,53 @@ footer h4{
     border-top: 10px solid #fffbc9;
     padding-top: 1rem;
 }
-
+@media(min-width:1080px){
+    .hero-section{
+        background-size: cover;
+        background-position: center;
+    }
+    header{
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        padding: 1rem;
+    }
+    nav{
+        padding: 1rem;
+    }
+    nav img{
+        display: flex;
+        right: 10rem;
+    }
+    header img{
+        display: flex;
+        margin: 0;
+        max-width: 10%;
+    }
+    h1{
+        display: flex;
+        font-size: 100px;
+        justify-content: flex-end;
+        padding-right: 2rem;
+    }
+    footer{
+        display: flex;
+        align-items: flex-start;
+        padding: 1rem;
+    }
+    footer h4{
+        align-items: center;
+    }
+    .image-wrapper{
+        align-items: flex-end;
+        max-width: 50%;
+        height: auto;
+        float: right;
+    }
+    .about h1 p{
+        float: left;
+    }
+    .about h1{
+        float: left;
+    }
+}
