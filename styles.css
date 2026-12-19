@@ -8,6 +8,7 @@ body{
     background-position: -70px -40px;
     background-repeat: no-repeat;
     min-height: 80vh;
+    max-width: 100%;
 }
 header img{
     max-width: 15%;
@@ -108,19 +109,19 @@ footer h4{
 .image-about{
     max-width: 7rem;
     position: absolute;
-    top: 109.1rem;
+    top: 111rem;
     right: 16.5rem;
 }
 .base-image{
     display: block;
-    max-width: 100%;
+    width: 100%;
     height: auto;
 }
 .overlay-image{
     position: absolute;
     bottom: 77px;
     right: 77px;
-    width: 20rem;
+    width: 70%;
     z-index: 2;
     border: 8px solid #d56240;
 }
@@ -193,7 +194,7 @@ footer h4{
 .image-roots{
     max-width: 7rem;
     position: absolute;
-    top: 113.75rem;
+    top: 115.75rem;
     right: 16.5rem;
 }
 .img-footer{
@@ -363,7 +364,7 @@ footer h4{
 .image-menu{
     max-width: 7rem;
     position: absolute;
-    top: 210.1rem;
+    top: 212rem;
     right: 16.5rem;
 }
 .menu footer{
@@ -466,61 +467,222 @@ footer h4{
 }
 .image-contact{
     max-width: 7rem;
-    position: absolute;
-    top: 77.25rem;
+    position: absolute;    
+    top: 79.25rem;
     right: 16.5rem;
 }
 .contact footer{
     border-top: 10px solid #fffbc9;
     padding-top: 1rem;
 }
-@media(min-width:1080px){
+@media(min-width: 1024px){
     .hero-section{
         background-size: cover;
         background-position: center;
+        background-repeat: no-repeat;
+        min-height: 82vh;
+        max-width: 100%;
+        display: flex;
+        flex-direction: column;
     }
     header{
         display: flex;
         justify-content: space-between;
         align-items: flex-start;
-        padding: 1rem;
+        padding: 1rem 2rem;
     }
-    nav{
-        padding: 1rem;
+    header>a>img{
+        width: 50px;
+        max-width: none;
+        margin: 0;
+        padding: 0;
+    }
+    header nav{
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+    }
+    nav a{
+        font-size: 30px;
+        margin: 0;
+        display: flex;
+        align-items: center;
     }
     nav img{
-        display: flex;
-        right: 10rem;
-    }
-    header img{
-        display: flex;
+        width: 20px;
+        max-width: none;
+        position: static;
         margin: 0;
-        max-width: 10%;
+        padding: 0;
+    }
+    .push-right{
+        margin-left: 0;
+    }
+    main{
+        flex: 1;
+        display: flex;
+        justify-content: flex-end;
+        align-items: flex-end;
     }
     h1{
-        display: flex;
-        font-size: 100px;
-        justify-content: flex-end;
-        padding-right: 2rem;
+        padding: 0;
+        margin: 0 2rem 1rem 0;
     }
     footer{
         display: flex;
-        align-items: flex-start;
-        padding: 1rem;
-    }
-    footer h4{
         align-items: center;
+        min-height: 18vh;
+        padding: 1rem 2rem;
+        box-sizing: border-box;
+        gap: 2.5rem;
     }
-    .image-wrapper{
-        align-items: flex-end;
-        max-width: 50%;
-        height: auto;
-        float: right;
+    .footer h4{
+        margin: 0;
+        padding: 0;
     }
-    .about h1 p{
-        float: left;
+    .img-footer{
+        display: flex;
+        position: static;
+        align-items: center;
+        margin-left: auto;
+        padding: 0;
+        gap: 1.5rem;
+    }
+    .img-footer img{
+        width: 50px;
+        max-width: none;
+        height: 50px;
+    }
+    .image-size{
+        position: static;
+        width: 50px;
+        max-width: none;
+        height: 50px;
+        margin-left: -1rem;
+    }
+    .about{
+        position: relative;
+    }
+    .about header{
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        box-sizing: border-box;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        padding: 1rem 2rem;
+        z-index: 3;
+    }
+    .about header>a>img{
+        width: 50px;
+        max-width: none;
+        margin: 0;
+        padding: 0;
+    }
+    .about nav{
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+    }
+    .about nav img{
+        position: static;
+        width: 20px;
+        max-width: none;
+        margin: 0;
+        padding: 0;
+    }
+    .about .push-right{
+        margin-left: 0;
+    }
+    .about main{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto auto 1fr;
+        min-height: 85vh;
+        align-items: start;
     }
     .about h1{
-        float: left;
+        grid-column: 1;
+        grid-row: 1;
+        padding: 0;
+        margin: 6rem 0 2rem 11%;
+    }
+    .about .image-wrapper{
+        grid-column: 2;
+        grid-row: 1 / 4;
+        position: relative;
+        display: block;
+        width: 100%;
+        height: 100%;
+        min-height: 85vh;
+        overflow: hidden;
+    }
+    .about .base-image{
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+    .about .overlay-image{
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        bottom: auto;
+        right: auto;
+        transform: translate(-50%, -48%);
+        width: 67%;
+        height: auto;
+        z-index: 2;
+    }
+    .about main>p{
+        grid-column: 1;
+        grid-row: 2;
+        margin: 1rem 12% 0 17%;
+    }
+    .about .link{
+        grid-column: 1;
+        grid-row: 3;
+        margin: 1rem 5% 3rem 25%;
+    }
+    .about .link{
+        margin: 0;
+        padding: 0;
+    }
+    .about footer{
+        display: flex;
+        align-items: center;
+        min-height: 18vh;
+        padding: 1rem 2rem;
+        box-sizing: border-box;
+        gap: 2.5rem;
+    }
+    .about footer h4{
+        margin: 0;
+        padding: 0;
+    }
+    .about .img-footer{
+        display: flex;
+        position: static;
+        align-items: center;
+        margin-left: auto;
+        padding: 0;
+        gap: 1.5rem;
+    }
+    .about .img-footer img{
+        width: 50px;
+        max-width: none;
+        height: 50px;
+    }
+    .about .image-about{
+        position: static;
+        width: 50px;
+        max-width: none;
+        height: 50px;
+        margin-left: -1rem;
     }
 }
